@@ -1,3 +1,3 @@
 # aditi_demo
-This is mt first Git Repository
+This is my first Git Repository
 Author - Aditi Sanghvi
